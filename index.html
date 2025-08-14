@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stone • Paper • Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="aurora"></div>
+  
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Stone • Paper • Scissors</h1>
+        <span class="caption">(Press R / P / S)</span>
+      </div>
+    </header>
+
+    <div class="bar">
+      <div class="score">
+        <div class="pill">Player: <span id="player-score" class="count">0</span></div>
+        <div class="pill">Computer: <span id="computer-score" class="count">0</span></div>
+      </div>
+      <div class="controls">
+        <button class="btn" onclick="resetGame()">Reset</button>
+      </div>
+    </div>
+
+    <div class="arena">
+      <div class="choice">
+        <h2>Player</h2>
+        <div id="player-choice" class="symbol">?</div>
+      </div>
+      <div class="choice">
+        <h2>Computer</h2>
+        <div id="computer-choice" class="symbol">?</div>
+      </div>
+    </div>
+
+    <div class="result" id="result">Make your move!</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

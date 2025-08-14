@@ -1,0 +1,115 @@
+:root {
+  --bg: #0b0f1a;
+  --ink: #e6eefc;
+  --muted: #b5c1db;
+  --accent-1: #7c9df7;
+  --accent-2: #88f7c1;
+  --accent-3: #f7b08a;
+  --danger: #ff6b7a;
+  --ok: #5ff3a5;
+  --radius-xl: 28px;
+}
+
+/* Reset */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Aurora Background */
+.aurora {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(35vw 35vw at 10% 20%, #2a3a83 0%, transparent 60%),
+    radial-gradient(30vw 30vw at 90% 30%, #134e4a 0%, transparent 60%),
+    radial-gradient(40vw 40vw at 30% 80%, #6b21a8 0%, transparent 60%),
+    radial-gradient(35vw 35vw at 80% 75%, #1e3a8a 0%, transparent 60%);
+  filter: blur(60px);
+  opacity: 0.55;
+  animation: drift 32s linear infinite alternate;
+  z-index: -1;
+}
+@keyframes drift {
+  to { transform: translateY(-4vh) scale(1.02); }
+}
+
+/* Layout */
+.wrap {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 1rem;
+  display: grid;
+  gap: 20px;
+}
+
+/* Header */
+.title h1 {
+  font-size: clamp(28px, 4vw, 48px);
+}
+.caption {
+  color: var(--muted);
+}
+
+/* Info bar */
+.bar {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--radius-xl);
+  padding: 1rem;
+  backdrop-filter: blur(8px);
+  
+}
+
+.pill {
+  padding: 8px 14px;
+  border-radius: 50px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 10px;
+}
+
+.count {
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Arena */
+.arena {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+.symbol {
+  font-size: 3rem;
+  margin-top: 10px;
+}
+
+/* Result text */
+.result {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.score {
+  display: flex;
+  flex-direction: row;      /* force horizontal layout */
+  gap: 12px;                /* space between Player and Computer */
+  align-items: center;      /* align vertically */
+  flex-wrap: wrap;          /* wrap on small screens */
+}
